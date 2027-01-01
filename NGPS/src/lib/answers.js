@@ -7,6 +7,7 @@
 import { getEvent } from "./events.js";
 import { LEADER } from "./leadership.js";
 import { TRACK_RECORD } from "./inspections.js";
+import { GUIDES, guideText } from "./guides.js";
 
 const INDIA = getEvent("cphi-india-2026");
 const MILAN = getEvent("cphi-milan-2026");
@@ -98,6 +99,8 @@ export const PAGE_BRIEFS = {
   "/events": [
     `NexGen Pharma Solutions exhibited at ${INDIA.name} (${INDIA.dates}, ${INDIA.venue}, ${INDIA.city}), ${MILAN.name} (${MILAN.dates}, ${MILAN.venue}), CPHI Worldwide 2025 in Frankfurt and CPHI India 2024.`,
   ],
+  "/guides": GUIDES.map((g) => `${g.title}: ${g.summary}`),
+  ...Object.fromEntries(GUIDES.map((g) => [`/guides/${g.slug}`, guideText(g)])),
   "/contactus": [
     `Contact NexGen Pharma Solutions: inquiry@nexgenpharmasolutions.com, +91 75748 85488. Office: ${ADDRESS_LINE}. Replies within 24 hours.`,
   ],

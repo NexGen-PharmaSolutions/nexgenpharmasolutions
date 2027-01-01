@@ -14,6 +14,8 @@ const Training = lazy(() => import("./screens/Training"));
 const Contactus = lazy(() => import("./screens/Contactus"));
 const Regaff = lazy(() => import("./screens/Regaff"));
 const Events = lazy(() => import("./screens/Events"));
+const Guides = lazy(() => import("./screens/Guides"));
+const Guide = lazy(() => import("./screens/Guide"));
 const NexGenManagementSystem = lazy(() => import("./screens/NexGenManagementSystem"));
 const PrivacyPolicy = lazy(() => import("./screens/PrivacyPolicy"));
 const TermsConditions = lazy(() => import("./screens/TermsConditions"));
@@ -48,6 +50,8 @@ export default function App() {
             <Route path="/contactus" element={<Contactus />} />
             <Route path="/regulatoryaffairs" element={<Regaff />} />
             <Route path="/events" element={<Events />} />
+            <Route path="/guides" element={<Guides />} />
+            <Route path="/guides/:slug" element={<Guide />} />
             <Route path="/products/nexgen-management-system" element={<NexGenManagementSystem />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/terms-conditions" element={<TermsConditions />} />
