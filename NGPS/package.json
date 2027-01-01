@@ -10,7 +10,8 @@
     "dev": "vite",
     "build": "vite build && node scripts/prerender-head.mjs",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",

@@ -47,10 +47,10 @@ export default function GmpAuditIndia() {
   return (
     <>
       <PageHero
-        crumb="GMP Audit Company in India"
+        crumb="GMP Consultants in India"
         eyebrow="GMP audit & consulting company · India"
-        title="India's GMP audit partner with a 100% inspection success record."
-        highlight={[6, 7, 8]}
+        title="India's GMP consultants and audit partner, with a 100% inspection success record."
+        highlight={[8, 9, 10]}
         intro="NexGen Pharma Solutions Pvt. Ltd. prepares API, sterile and finished-dose manufacturers in India for USFDA, EDQM, KFDA, MHRA, WHO-GMP, EU GMP, PMDA, ANVISA and other major inspections, and every client we have prepared has cleared."
         scene="gyro"
         primary={{ to: "/contactus", label: "Book a mock inspection" }}

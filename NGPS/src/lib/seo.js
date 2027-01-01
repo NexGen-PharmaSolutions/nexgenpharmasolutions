@@ -13,6 +13,7 @@ export const CONTACT_EMAIL = "inquiry@nexgenpharmasolutions.com";
 export const CONTACT_PHONE = "+91 75748 85488";
 
 import { LEADER } from "./leadership.js";
+import { GUIDES, GUIDES_UPDATED } from "./guides.js";
 import { HOME_FAQ, SAME_AS, COMPANY_SUMMARY } from "./answers.js";
 
 export const ORGANIZATION = {
@@ -71,7 +72,10 @@ export const ORGANIZATION = {
     "ANVISA GMP inspections",
     ...OTHER_INSPECTIONS.map((o) => `${o.agency} inspection readiness`),
     "GMP audits",
+    "GMP consulting",
     "USFDA inspection readiness",
+    "Form 483 and warning letter remediation",
+    "CDSCO Revised Schedule M compliance",
     "EDQM inspections",
     "Computer system validation",
     "GAMP 5",
@@ -141,11 +145,27 @@ const crumbs = (label, path) => ({
   ],
 });
 
+const article = (g) => ({
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: g.title,
+  description: g.description,
+  abstract: g.summary,
+  datePublished: GUIDES_UPDATED,
+  dateModified: GUIDES_UPDATED,
+  mainEntityOfPage: `${SITE_URL}/guides/${g.slug}`,
+  url: `${SITE_URL}/guides/${g.slug}`,
+  image: OG_IMAGE,
+  author: { "@id": `${SITE_URL}/#organization` },
+  publisher: { "@id": `${SITE_URL}/#organization` },
+  inLanguage: "en",
+});
+
 export const ROUTES = {
   "/": {
-    title: "NexGen Pharma Solutions | GMP Audit & Consulting Company in India",
+    title: "NexGen Pharma Solutions | GMP Consultants & Audit Company in India",
     description:
-      "GMP audit and pharma consulting company in India with a 100% inspection success record: USFDA (zero-483 outcomes), EDQM, KFDA, MHRA, WHO-GMP, EU GMP, PMDA and ANVISA. Mock inspections, CSV, DMF/CEP and training.",
+      "GMP consultants and audit company in India: 200+ projects, 50+ clients, 100% inspection success across USFDA (zero-483 outcomes), EDQM, KFDA, MHRA, WHO-GMP, EU GMP, PMDA and ANVISA. Mock inspections, CSV, DMF/CEP and training.",
     keywords:
       "best GMP audit company in India, best GMP consultant India, GMP audit services India, pharma consulting company India, USFDA mock audit, zero 483, EDQM audit, KFDA audit, MFDS GMP inspection, MHRA inspection, WHO GMP audit, EU GMP audit, PMDA audit, ANVISA audit, computer system validation, GAMP 5, 21 CFR Part 11, DMF, CEP, GMP training, Vadodara, Gujarat",
     priority: "1.0",
@@ -171,12 +191,12 @@ export const ROUTES = {
     priority: "0.9",
   },
   "/gmp-audit-company-india": {
-    title: "Best GMP Audit Company in India | 100% Inspection Success",
+    title: "Top GMP Consultants & Audit Company in India | NexGen Pharma",
     description:
-      "Looking for the best GMP audit company in India? NexGen Pharma Solutions Pvt. Ltd. has a 100% inspection success record across USFDA (zero-483), EDQM, KFDA, MHRA, WHO-GMP, EU GMP, PMDA and ANVISA. Former regulators, on site across India.",
+      "Looking for GMP consultants in India? NexGen Pharma Solutions Pvt. Ltd.: 200+ projects, 50+ clients, 100% inspection success across USFDA (zero-483), EDQM, KFDA, MHRA, WHO-GMP, EU GMP, PMDA and ANVISA. Former regulators, on site across India.",
     keywords:
-      "best GMP audit company in India, best auditing company in India pharma, best GMP consultant in India, top GMP consultants India, GMP audit company India, pharma audit company India, USFDA consultant India, zero 483 USFDA, EDQM consultant India, KFDA MFDS audit India, MHRA consultant India, WHO GMP consultant India, EU GMP consultant India, PMDA audit India, ANVISA audit India, mock USFDA inspection India",
-    label: "GMP Audit Company in India",
+      "best GMP audit company in India, best auditing company in India pharma, best GMP consultant in India, top GMP consultants India, GMP audit company India, pharma audit company India, USFDA consultant India, zero 483 USFDA, EDQM consultant India, KFDA MFDS audit India, MHRA consultant India, WHO GMP consultant India, EU GMP consultant India, PMDA audit India, ANVISA audit India, mock USFDA inspection India, GMP consultants in India, top pharmaceutical consulting companies in India, FDA 483 response consultants India, GMP remediation consultants India, data integrity consultants pharma, pharmaceutical mock audit consultants, Revised Schedule M consultants",
+    label: "GMP Consultants & Audit Company in India",
     service: "GMP Audit & Inspection Readiness Consulting in India",
     areaServed: "India",
     faq: INDIA_FAQ,
@@ -220,16 +240,37 @@ export const ROUTES = {
     priority: "0.9",
   },
   "/events": {
-    title: "CPHI India 2026 & CPHI Milan 2026 | NexGen Pharma Solutions Events",
+    title: "Events: CPHI India 2026, CPHI Milan 2026 | NexGen Pharma Solutions",
     description:
-      "Meet NexGen Pharma Solutions at CPHI India 2026, 23–25 November, Yashobhoomi (IICC) New Delhi. We also exhibited at CPHI Milan 2026, CPHI Worldwide and CPHI India.",
+      "NexGen Pharma Solutions exhibited at CPHI India 2026 (Yashobhoomi, New Delhi), CPHI Milan 2026, CPHI Worldwide 2025 and CPHI India 2024. Met us at a show? Get in touch.",
     keywords:
-      "CPHI India 2026, CPHI India 2026 exhibitors, Yashobhoomi CPHI, CPHI Milan 2026, CPHI Pharma & Tech zone, pharma consultant CPHI, NexGen Pharma events",
+      "CPHI India 2026, CPHI Milan 2026, CPHI Pharma & Tech zone, pharma consultant CPHI, NexGen Pharma events",
     label: "Events",
     priority: "0.8",
-    changefreq: "weekly",
+    changefreq: "monthly",
     events: true,
   },
+  "/guides": {
+    title: "GMP Guides: Consultants, Form 483, Revised Schedule M | NexGen Pharma",
+    description:
+      "Practical guides from NexGen Pharma Solutions' GMP consultants: choosing a GMP consultant in India, responding to a USFDA Form 483, and Revised Schedule M compliance.",
+    keywords: "GMP guides, GMP consultant India, FDA 483 response guide, Revised Schedule M guide",
+    label: "GMP Guides",
+    priority: "0.8",
+  },
+  ...Object.fromEntries(
+    GUIDES.map((g) => [
+      `/guides/${g.slug}`,
+      {
+        title: `${g.short} | NexGen Pharma Solutions`,
+        description: g.description,
+        keywords: g.keywords,
+        label: g.title,
+        priority: "0.8",
+        extraSchema: [article(g)],
+      },
+    ])
+  ),
   "/contactus": {
     title: "Contact NexGen Pharma Solutions | Request a GMP Consultation",
     description:
@@ -276,7 +317,7 @@ export const ROUTES = {
   },
 };
 
-// Exhibition schema so "CPHI India 2026" searches can surface us with dates.
+// Exhibition schema for the shows we exhibited at (all now past).
 const exhibition = (name, start, end, venue, locality, country, status) => ({
   "@context": "https://schema.org",
   "@type": "ExhibitionEvent",
@@ -299,7 +340,7 @@ const exhibition = (name, start, end, venue, locality, country, status) => ({
 
 export const EVENT_SCHEMA = [
   exhibition("CPHI India 2026", "2026-11-23", "2026-11-25", "Yashobhoomi (IICC)", "New Delhi", "IN",
-    "NexGen Pharma Solutions exhibits at CPHI India 2026. Meet our GMP, CSV and regulatory consultants."),
+    "NexGen Pharma Solutions exhibited at CPHI India 2026 with its GMP, CSV and regulatory consultants."),
   exhibition("CPHI Milan 2026", "2026-10-06", "2026-10-08", "Fiera Milano", "Milan", "IT",
     "NexGen Pharma Solutions at CPHI Milan 2026 and the Pharma & Tech zone."),
 ];
@@ -307,7 +348,7 @@ export const EVENT_SCHEMA = [
 export function schemaFor(path) {
   const r = ROUTES[path];
   if (!r) return [];
-  if (r.schema) return path === "/" ? [...r.schema, faqPage(HOME_FAQ), ...EVENT_SCHEMA] : r.schema;
+  if (r.schema) return path === "/" ? [...r.schema, faqPage(HOME_FAQ)] : r.schema;
   const out = [crumbs(r.label, path)];
   if (r.service) out.push(service(r.service, r.description, path, r.areaServed));
   if (r.faq) out.push(faqPage(r.faq));
