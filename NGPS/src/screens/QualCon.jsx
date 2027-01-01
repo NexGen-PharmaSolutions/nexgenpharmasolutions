@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import { PageHero, SectionHeading, CtaBand, Tag, IconTile } from "../components/ui/blocks";
 import { Reveal, Stagger, StaggerItem, GlowCard, TiltCard } from "../components/ui/motion";
+import { PQS_ELEMENTS, PROCESS, QUALITY_FAQ, WARNING_SIGNS } from "../lib/quality";
 
 const MAIL = "mailto:inquiry@nexgenpharmasolutions.com";
 
@@ -124,32 +125,7 @@ const MODELS = [
   },
 ];
 
-const FAQS = [
-  {
-    q: "What is the typical timeline for a deviation investigation and CAPA implementation?",
-    a: "A complete deviation investigation typically takes 2-4 weeks depending on complexity, including root cause analysis, impact assessment, and CAPA development. CAPA implementation timelines vary by corrective action scope but generally range from 4-12 weeks with verification activities.",
-  },
-  {
-    q: "Do you provide support during regulatory inspections?",
-    a: "Yes, we provide comprehensive inspection readiness support including mock audits, documentation review, personnel training, and on-site support during actual regulatory inspections. Our team can assist with inspector interactions and deficiency response preparation.",
-  },
-  {
-    q: "Can you help remediate existing quality system gaps?",
-    a: "Absolutely. We conduct comprehensive gap assessments against regulatory requirements (EU GMP, FDA 21 CFR, ICH guidelines), develop detailed remediation plans with timelines, and provide implementation support including SOP development, training, and effectiveness verification.",
-  },
-  {
-    q: "What's included in your data integrity assessment services?",
-    a: "Our data integrity services include ALCOA+ compliance assessments, audit trail reviews, computerized system evaluations, manual record reviews, gap analysis reports, corrective action plans, and staff training on data governance principles.",
-  },
-  {
-    q: "Do you offer ongoing quality consulting support?",
-    a: "Yes, we offer flexible engagement models including project-based consulting for specific issues, monthly retainer arrangements for ongoing support, and embedded quality resources who work as an extension of your team for continuous quality system management.",
-  },
-  {
-    q: "How do you ensure confidentiality of our quality data?",
-    a: "We maintain strict confidentiality through comprehensive NDAs, secure data handling protocols, limited access controls, and adherence to data protection regulations. All consultants are trained on confidentiality requirements and professional ethics.",
-  },
-];
+const FAQS = QUALITY_FAQ.map(([q, a]) => ({ q, a }));
 
 function FaqList({ items, idPrefix }) {
   const [open, setOpen] = useState(0);
@@ -255,6 +231,33 @@ const QualCon = () => {
         </Stagger>
       </section>
 
+
+      {/* Warning signs */}
+      <section className="relative py-16 md:py-32" aria-labelledby="qc-signs">
+        <div className="absolute inset-0 -z-10 bg-grid opacity-25 mask-fade-b" />
+        <div className="container">
+          <div id="qc-signs">
+            <SectionHeading
+              eyebrow="Where inspections go wrong"
+              title="Six signs your quality system needs attention"
+              highlight={[5]}
+              intro="The patterns we most often find in gap assessments, and the ones inspectors most often write up."
+            />
+          </div>
+          <Stagger as="ul" className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {WARNING_SIGNS.map((w) => (
+              <StaggerItem as="li" key={w.title}>
+                <GlowCard className="flex h-full flex-col p-7">
+                  <AlertTriangle className="h-5 w-5 text-copper-400" aria-hidden="true" />
+                  <h3 className="mt-5 text-xl text-champagne">{w.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-champagne-muted">{w.text}</p>
+                </GlowCard>
+              </StaggerItem>
+            ))}
+          </Stagger>
+        </div>
+      </section>
+
       {/* Facilities & systems covered */}
       <section className="relative py-16 md:py-32" aria-labelledby="qc-facilities">
         <div className="absolute inset-0 -z-10 bg-obsidian-900/60" />
@@ -296,6 +299,31 @@ const QualCon = () => {
         </div>
       </section>
 
+
+      {/* PQS elements */}
+      <section className="container py-16 md:py-32" aria-labelledby="qc-pqs">
+        <div id="qc-pqs">
+          <SectionHeading
+            eyebrow="Pharmaceutical quality system"
+            title="The four systems an inspector tests"
+            highlight={[4]}
+            intro="ICH Q10 describes a pharmaceutical quality system built on four elements. We assess each one against EU GMP, USFDA and Revised Schedule M expectations."
+          />
+        </div>
+        <Stagger className="mt-14 grid gap-5 md:grid-cols-2">
+          {PQS_ELEMENTS.map((e, i) => (
+            <StaggerItem key={e.title}>
+              <TiltCard className="flex h-full flex-col p-7 md:p-8" max={4}>
+                <span className="font-mono text-xs text-copper-400">0{i + 1}</span>
+                <h3 className="mt-4 text-xl text-champagne md:text-2xl">{e.title}</h3>
+                <p className="mt-1 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-champagne-faint">{e.ref}</p>
+                <p className="mt-4 text-sm leading-relaxed text-champagne-muted md:text-base">{e.text}</p>
+              </TiltCard>
+            </StaggerItem>
+          ))}
+        </Stagger>
+      </section>
+
       {/* What you get */}
       <section className="container py-16 md:py-32" aria-labelledby="qc-deliverables">
         <div id="qc-deliverables">
@@ -317,6 +345,34 @@ const QualCon = () => {
             </StaggerItem>
           ))}
         </Stagger>
+      </section>
+
+
+      {/* How an engagement runs */}
+      <section className="relative py-16 md:py-32" aria-labelledby="qc-process">
+        <div className="absolute inset-0 -z-10 bg-obsidian-900/60" />
+        <div className="hairline absolute inset-x-0 top-0" />
+        <div className="container">
+          <div id="qc-process">
+            <SectionHeading
+              eyebrow="How it works"
+              title="From first call to inspection-ready"
+              highlight={[4]}
+              intro="Every engagement follows the same four steps, scaled to the size of the problem."
+            />
+          </div>
+          <Stagger as="ol" className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {PROCESS.map((p, i) => (
+              <StaggerItem as="li" key={p.title}>
+                <GlowCard className="flex h-full flex-col p-7">
+                  <span className="font-display text-3xl text-copper-200">{String(i + 1).padStart(2, "0")}</span>
+                  <h3 className="mt-4 text-xl text-champagne">{p.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-champagne-muted">{p.text}</p>
+                </GlowCard>
+              </StaggerItem>
+            ))}
+          </Stagger>
+        </div>
       </section>
 
       {/* Timelines */}

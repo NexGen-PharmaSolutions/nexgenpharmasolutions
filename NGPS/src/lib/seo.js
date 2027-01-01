@@ -14,6 +14,7 @@ export const CONTACT_PHONE = "+91 75748 85488";
 
 import { LEADER } from "./leadership.js";
 import { GUIDES, GUIDES_UPDATED } from "./guides.js";
+import { QUALITY_FAQ } from "./quality.js";
 import { HOME_FAQ, SAME_AS, COMPANY_SUMMARY } from "./answers.js";
 
 export const ORGANIZATION = {
@@ -211,6 +212,7 @@ export const ROUTES = {
     label: "Quality Consulting",
     service: "Pharmaceutical Quality Consulting",
     priority: "0.9",
+    faq: QUALITY_FAQ,
   },
   "/computersystemvalidations": {
     title: "Computer System Validation (CSV) | GAMP 5, Part 11 & Annex 11",
