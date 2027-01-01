@@ -16,7 +16,7 @@ export const EVENTS = [
     // Daily show hours used for meeting slots (IST).
     hours: { open: 10, close: 18 },
     blurb:
-      "We are exhibiting at CPHI India 2026. Book a slot with our consultants to talk GMP audits, CSV, data integrity and DMF/CEP strategy.",
+      "We exhibited at CPHI India 2026, meeting Indian and international API and formulation manufacturers about GMP audits, CSV, data integrity and DMF/CEP strategy.",
     image: "/CPhI india .jpg",
   },
   {

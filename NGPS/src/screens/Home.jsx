@@ -22,7 +22,6 @@ import {
 } from "lucide-react";
 import Lazy3D from "../components/ui/Lazy3D";
 import { LeadershipTeaser } from "../components/Leadership";
-import Countdown from "../components/ui/Countdown";
 import {
   Reveal,
   Stagger,
@@ -113,15 +112,15 @@ function Hero() {
       <motion.div style={{ y, opacity }} className="container relative">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: EASE, delay: 0.2 }}>
           <Link
-            to="/events"
+            to="/gmp-audit-company-india"
             className="group inline-flex max-w-full items-center gap-2 rounded-full border border-copper-400/30 bg-obsidian-900/70 py-1.5 pl-1.5 pr-4 text-xs text-champagne-soft backdrop-blur transition-colors hover:border-copper-300/60 sm:gap-3"
           >
             <span className="shrink-0 rounded-full bg-copper-400 px-2.5 py-1 font-mono text-[0.62rem] font-semibold uppercase tracking-wider text-obsidian-950">
-              Next
+              200+
             </span>
             <span className="truncate">
-              Meet us at <strong className="font-semibold text-champagne">{INDIA.name}</strong>
-              <span className="hidden sm:inline"> · {INDIA.dates.replace(" 2026", "")} · New Delhi</span>
+              <strong className="font-semibold text-champagne">Projects delivered</strong>
+              <span className="hidden sm:inline"> · 50+ clients · 15+ countries</span>
             </span>
             <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
           </Link>
@@ -415,7 +414,7 @@ function Cphi() {
             <span className="eyebrow">On the show floor</span>
           </Reveal>
           <h2 id="cphi-title" className="mt-5 text-display-md text-champagne">
-            <SplitText as="span" text="Milan, done. New Delhi, next." highlight={[3]} className="block" />
+            <SplitText as="span" text="Milan. New Delhi. Thank you." highlight={[3, 4]} className="block" />
           </h2>
         </div>
         <Reveal delay={0.2}>
@@ -426,17 +425,15 @@ function Cphi() {
       </div>
 
       <div className="mt-14 grid gap-6 lg:grid-cols-[1.25fr_1fr]">
-        {/* CPHI India 2026: upcoming */}
+        {/* CPHI India 2026: exhibited */}
         <Reveal>
           <div className="relative isolate h-full overflow-hidden rounded-[2rem] border border-copper-400/30 bg-obsidian-900 p-8 md:p-12">
             <img src={INDIA.image} alt="" aria-hidden="true" loading="lazy" className="absolute inset-0 -z-20 h-full w-full object-cover opacity-20" />
             <div className="absolute inset-0 -z-10 bg-gradient-to-br from-obsidian-950/95 via-obsidian-900/85 to-copper-800/40" />
             <div className="absolute -right-24 -top-24 -z-10 h-80 w-80 rounded-full bg-copper-500/30 blur-[100px]" />
             <div className="flex flex-wrap items-center gap-3">
-              <span className="rounded-full bg-copper-400 px-3 py-1 font-mono text-[0.65rem] font-semibold uppercase tracking-wider text-obsidian-950">
-                We&rsquo;re exhibiting
-              </span>
-              <span className="font-mono text-xs text-champagne-muted">Coming up next</span>
+              <CheckCircle2 className="h-5 w-5 text-sage" />
+              <span className="font-mono text-xs uppercase tracking-[0.18em] text-sage">We exhibited</span>
             </div>
             <h3 className="mt-8 font-display text-display-md text-champagne">{INDIA.name}</h3>
             <div className="mt-5 flex flex-wrap gap-x-8 gap-y-3 text-sm text-champagne-soft">
@@ -447,10 +444,12 @@ function Cphi() {
               )}
             </div>
             <p className="mt-6 max-w-lg text-champagne-muted">{INDIA.blurb}</p>
-            <Countdown event={INDIA} className="mt-10 max-w-lg" />
+            <p className="mt-4 max-w-lg text-champagne-muted">
+              Thank you to everyone who visited. If we met at the show, we would be glad to pick up the conversation.
+            </p>
             <div className="mt-10 flex flex-wrap gap-4">
-              <CtaLink to="/contactus?event=cphi-india-2026">Book a meeting</CtaLink>
-              <CtaLink to="/events" variant="ghost">Event details</CtaLink>
+              <CtaLink to="/contactus?event=cphi-india-2026">Met us at CPHI India? Follow up</CtaLink>
+              <CtaLink to="/events" variant="ghost">All events</CtaLink>
             </div>
           </div>
         </Reveal>
