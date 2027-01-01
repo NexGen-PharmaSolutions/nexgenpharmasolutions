@@ -8,6 +8,7 @@ import { getEvent } from "./events.js";
 import { LEADER } from "./leadership.js";
 import { TRACK_RECORD } from "./inspections.js";
 import { GUIDES, guideText } from "./guides.js";
+import { QUALITY_BRIEFS } from "./quality.js";
 
 const INDIA = getEvent("cphi-india-2026");
 const MILAN = getEvent("cphi-milan-2026");
@@ -84,9 +85,7 @@ export const PAGE_BRIEFS = {
     "NexGen Pharma Solutions Pvt. Ltd. is a GMP audit company in India with a 100% inspection success record across USFDA, EDQM, KFDA (MFDS), MHRA, WHO-GMP, EU GMP, PMDA and ANVISA. Audits are led by former regulators and senior QA heads.",
     "The team audits on site across Gujarat, Hyderabad, Visakhapatnam, Mumbai, Pune, Baddi, Bengaluru, Goa and Sikkim, and prepares sites for CDSCO Revised Schedule M as well as international regulators.",
   ],
-  "/qualityconsulting": [
-    "Pharmaceutical quality consulting from NexGen Pharma Solutions: quality management system design, CAPA and deviation management, ALCOA+ data integrity remediation, Form 483 and warning letter responses, root-cause investigations and re-inspection readiness.",
-  ],
+  "/qualityconsulting": QUALITY_BRIEFS,
   "/computersystemvalidations": [
     "Computer system validation (CSV and CSA) for GxP systems: LIMS, ERP, MES, SCADA, chromatography data systems and AI or SaaS platforms. Risk-based GAMP 5 validation, 21 CFR Part 11 and EU GMP Annex 11 gap assessments, audit trail reviews and data integrity controls.",
   ],
