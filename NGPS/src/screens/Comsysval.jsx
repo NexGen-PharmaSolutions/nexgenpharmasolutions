@@ -389,8 +389,8 @@ function ReadinessMap() {
             <p className="flex items-start gap-3 text-sm leading-relaxed text-champagne-muted">
               <CalendarDays className="mt-0.5 h-4 w-4 flex-none text-copper-400" aria-hidden="true" />
               <span>
-                We were at CPHI Milan 2026 in the Pharma &amp; Tech Zone. Meet us next at{" "}
-                <span className="text-champagne">CPHI India 2026, 23–25 November, Yashobhoomi (IICC) New Delhi.</span>
+                We were at CPHI Milan 2026 in the Pharma &amp; Tech Zone and at{" "}
+                <span className="text-champagne">CPHI India 2026, Yashobhoomi (IICC) New Delhi.</span>
               </span>
             </p>
             <Link

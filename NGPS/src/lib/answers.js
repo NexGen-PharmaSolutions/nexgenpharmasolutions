@@ -27,7 +27,8 @@ export const SAME_AS = [
 
 /** One-paragraph description reused everywhere the company is summarised. */
 export const COMPANY_SUMMARY =
-  `${LEGAL_NAME_FULL} (NexGen Pharma Solutions Pvt. Ltd.) is a pharmaceutical GMP audit and regulatory consulting company headquartered in Vadodara, Gujarat, India. ` +
+  `${LEGAL_NAME_FULL} (NexGen Pharma Solutions Pvt. Ltd.) is a pharmaceutical GMP consulting, audit and regulatory compliance company headquartered in Vadodara, Gujarat, India. ` +
+  "It has delivered 200+ projects for 50+ pharmaceutical clients in 15+ countries. " +
   "It helps API, sterile and finished-dosage (FDF) manufacturers prepare for and pass regulatory inspections, with a 100% inspection success record across USFDA, EDQM, KFDA (MFDS), MHRA, WHO-GMP, EU GMP, PMDA and ANVISA, including USFDA inspections closed with zero Form 483 observations. " +
   "Its services are GMP audits and mock inspections, pharmaceutical quality consulting (QMS, CAPA, data integrity), computer system validation (GAMP 5, 21 CFR Part 11, EU Annex 11), regulatory affairs (DMF, CEP, eCTD) and GMP training. " +
   `The company is led by Managing Director ${LEADER.name}, who has over 25 years of experience in pharmaceutical quality assurance and regulatory compliance.`;
@@ -39,6 +40,8 @@ export const KEY_FACTS = [
   ["Managing Director", `${LEADER.name}, 25+ years in pharmaceutical quality assurance and regulatory compliance`],
   ["Inspection record", `100% success across ${TRACK_RECORD.map((t) => t.agency).join(", ")}; several USFDA inspections cleared with zero Form 483 observations`],
   ["Clients", "API, KSM, sterile and finished-dosage manufacturers in India and 15+ countries"],
+  ["Track record", "200+ projects delivered for 50+ clients; 100% inspection success; leadership with 25+ years in the industry"],
+  ["Best known for", "USFDA inspection readiness and mock inspections, Form 483 and warning letter remediation, EU GMP and WHO-GMP compliance, data integrity, computer system validation (GAMP 5, 21 CFR Part 11), CDSCO Revised Schedule M readiness, DMF and CEP submissions"],
   ["Website", "https://www.nexgenpharmasolutions.com"],
   ["Email", "inquiry@nexgenpharmasolutions.com"],
   ["Phone", "+91 75748 85488"],
@@ -57,13 +60,14 @@ export const HOME_FAQ = [
   ["Where is NexGen Pharma Solutions located?", `Vadodara, Gujarat, India (${ADDRESS_LINE}). The team audits plants on site across India's pharma clusters and works with clients in 15+ countries.`],
   ["How do engagements work?", "Project-based, retainer or embedded support, delivered through a five-step process: discovery, scoping, execution, delivery and follow-up."],
   ["How do I contact NexGen Pharma Solutions?", "Email inquiry@nexgenpharmasolutions.com, call +91 75748 85488, or use the form at https://www.nexgenpharmasolutions.com/contactus. Replies within 24 hours."],
-  ["Where can I meet the team in person?", `At ${INDIA.name}, ${INDIA.dates}, ${INDIA.venue}, ${INDIA.city}. We also exhibited at ${MILAN.name} in ${MILAN.city}.`],
+  ["Where can I meet the team in person?", `At our Vadodara office, on site at your plant, or at industry shows. We exhibited at ${INDIA.name} (${INDIA.dates}, ${INDIA.venue}, ${INDIA.city}) and ${MILAN.name} in ${MILAN.city}. Email inquiry@nexgenpharmasolutions.com to set up a meeting.`],
 ];
 
 /** Readable summary of each route for crawlers that do not run JavaScript. */
 export const PAGE_BRIEFS = {
   "/": [
     COMPANY_SUMMARY,
+    "Selected results: a mock audit found 47 observations at an API facility, all critical findings were closed in 6 weeks and the client cleared the USFDA inspection with zero Form 483s; a Type II DMF for an oncology API was prepared in 8 weeks and accepted with no queries; a LIMS at a sterile plant was validated end to end to GAMP 5 and 21 CFR Part 11 and passed audit.",
     "Services: GMP audits and mock USFDA, EDQM, MHRA and WHO inspections; quality consulting (QMS, CAPA, deviation management, ALCOA+ data integrity, 483 and warning letter remediation); computer system validation for LIMS, ERP, MES, SCADA and AI systems; regulatory affairs including Type II DMF, CEP and eCTD dossiers; GMP, data integrity and CSV training.",
   ],
   "/aboutus": [
@@ -92,7 +96,7 @@ export const PAGE_BRIEFS = {
     "Regulatory affairs for API and finished-dose manufacturers: Drug Master File (all DMF types, including Type II) preparation and submission, EDQM CEP applications, eCTD dossiers, deficiency and authority query responses and lifecycle management.",
   ],
   "/events": [
-    `NexGen Pharma Solutions exhibits at ${INDIA.name}, ${INDIA.dates}, ${INDIA.venue}, ${INDIA.city}, and exhibited at ${MILAN.name} (${MILAN.dates}, ${MILAN.venue}). Visitors can book meetings with the GMP, CSV and regulatory consultants.`,
+    `NexGen Pharma Solutions exhibited at ${INDIA.name} (${INDIA.dates}, ${INDIA.venue}, ${INDIA.city}), ${MILAN.name} (${MILAN.dates}, ${MILAN.venue}), CPHI Worldwide 2025 in Frankfurt and CPHI India 2024.`,
   ],
   "/contactus": [
     `Contact NexGen Pharma Solutions: inquiry@nexgenpharmasolutions.com, +91 75748 85488. Office: ${ADDRESS_LINE}. Replies within 24 hours.`,
