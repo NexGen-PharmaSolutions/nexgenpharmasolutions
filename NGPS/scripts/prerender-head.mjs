@@ -67,7 +67,7 @@ function staticContent(path, r) {
     ? `<h2>Frequently asked questions</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}`
     : "";
   return `<main data-prerender="true" style="max-width:60rem;margin:0 auto;padding:6rem 1.25rem;color:#f4eadb;font-family:system-ui,sans-serif;line-height:1.7">
-      <h1>${esc(path === "/" ? `${LEGAL_NAME_FULL}: GMP Audit & Pharma Consulting Company in India` : r.label)}</h1>
+      <h1>${esc(path === "/" ? `${LEGAL_NAME_FULL}: GMP Consultants & Audit Company in India` : r.label)}</h1>
       ${briefs.map((b) => `<p>${esc(b)}</p>`).join("")}
       ${facts}
       ${faqHtml}
