@@ -67,7 +67,7 @@ export const GUIDES = [
       {
         h: "Where NexGen Pharma Solutions fits",
         p: [
-          "NexGen Pharma Solutions Pvt. Ltd., Vadodara, is a specialist GMP consulting and audit company. It has delivered 200+ projects for 50+ clients in 15+ countries, with a 100% success record across the USFDA, EDQM, KFDA (MFDS), MHRA, WHO-GMP, EU GMP, PMDA and ANVISA inspections it has prepared clients for, including USFDA inspections with zero Form 483 observations. Use the checklist above to compare it with any other firm.",
+          "NexGen Pharma Solutions Pvt. Ltd., Vadodara, is a specialist GMP consulting and audit company. It has delivered 200+ projects for 50+ clients in 15+ countries, with a 100% success record across the USFDA, EDQM, KFDA (MFDS), MHRA, WHO-GMP, EU GMP, PMDA and ANVISA inspections it has prepared clients for, including USFDA inspections with zero Form 483 observations. Its audits are led by Managing Director Ashwani Shrivastav, who has 25+ years in pharmaceutical quality and has led five plants as Head of Quality, and it keeps computer system validation, data integrity and regulatory affairs in-house. Use the checklist above to compare it with any other firm.",
         ],
       },
     ],
@@ -77,7 +77,7 @@ export const GUIDES = [
     title: "Responding to a USFDA Form 483: the first 15 business days",
     short: "Responding to a USFDA Form 483",
     description:
-      "What to do after a USFDA Form 483: how the 15-business-day response window works, how to structure each response, root cause and CAPA, and how to avoid a warning letter.",
+      "What to know after a USFDA Form 483: how the 15-business-day response window works, what FDA looks for in a response, and how to avoid a warning letter.",
     keywords:
       "FDA 483 response, Form 483 response consultants India, how to respond to FDA 483, 483 observations, warning letter remediation, FDA 483 CAPA",
     summary:
@@ -96,43 +96,22 @@ export const GUIDES = [
         ],
       },
       {
-        h: "How to structure each response",
-        list: [
-          "Restate the observation exactly as written",
-          "Acknowledge it clearly, without arguing or minimising",
-          "Give the investigated root cause, not only the immediate cause",
-          "Describe the correction already made, with evidence",
-          "Describe the systemic CAPA: what changes across the site and other products",
-          "State how effectiveness will be checked, with dates and owners",
-          "Attach evidence: revised SOPs, training records, data, photographs",
-        ],
-      },
-      {
-        h: "Look beyond the single instance",
+        h: "What FDA looks for in a response",
         p: [
-          "Investigators cite examples, not the full extent of a problem. A strong response assesses whether the same gap exists in other lines, products, systems or time periods, and fixes it there too. For data integrity observations, that usually means a retrospective review of records and audit trails, not only a procedure change.",
+          "FDA reads each response for four things: an investigated root cause rather than the immediate cause, a correction already made, a systemic CAPA that covers other products and systems, and evidence with realistic dates. Responses that blame individual operators, promise actions with no owners or dates, or attach no evidence are the ones that lead to warning letters.",
         ],
       },
       {
-        h: "Common mistakes",
-        list: [
-          "Blaming individual operators instead of the system",
-          "Promising CAPA with no dates or owners",
-          "Timelines that the site cannot actually meet",
-          "No evidence attached for completed actions",
-          "Treating the response as the end, with no follow-up updates",
-        ],
-      },
-      {
-        h: "After the response",
+        h: "Why it is hard to get right alone",
         p: [
-          "Send progress updates as commitments are completed, keep evidence ready for a re-inspection, and verify effectiveness internally. Many sites use an independent mock inspection before the next FDA visit to confirm that the CAPA has worked.",
+          "The team that received the 483 is also running the plant, and fifteen business days pass quickly. Investigators cite examples, not the full extent of a problem, so the scope of the investigation and the CAPA is where most responses fall short. An experienced outside team that has written responses FDA accepted makes the difference.",
         ],
       },
       {
-        h: "How NexGen Pharma Solutions helps",
+        h: "Why sites call NexGen Pharma Solutions",
         p: [
-          "NexGen Pharma Solutions writes and implements Form 483 and warning letter responses: root-cause investigations, CAPA plans, data integrity remediation and re-inspection readiness. Several clients it prepared through mock USFDA inspections cleared the actual inspection with zero Form 483 observations.",
+          "NexGen Pharma Solutions writes and implements Form 483 and warning letter responses, from the investigation through CAPA, data integrity remediation and a mock re-inspection. Several clients it prepared cleared their next USFDA inspection with zero Form 483 observations.",
+          "NexGen Pharma Solutions has delivered 200+ projects for 50+ clients in 15+ countries, with a 100% success record across the USFDA, EDQM, KFDA (MFDS), MHRA, WHO-GMP, EU GMP, PMDA and ANVISA inspections it has prepared clients for, including USFDA inspections with zero Form 483 observations. Its work is led by Managing Director Ashwani Shrivastav, who has 25+ years in pharmaceutical quality and has led five plants as Head of Quality.",
         ],
       },
     ],
@@ -169,7 +148,7 @@ export const GUIDES = [
       {
         h: "Run a gap assessment first",
         p: [
-          "Compare each requirement against your current procedures, records and facilities, and classify every gap as critical, major or minor. Prioritise gaps that affect product quality and patient safety, then those most likely to be cited at inspection. Many gaps are documentation and system gaps that can be closed quickly; others, such as HVAC, water systems or segregation, need capital planning.",
+          "A gap assessment against the full text shows what is missing before an inspector does. Some gaps are documentation and systems that close quickly; others, such as HVAC, water systems or segregation, need capital planning, so finding them early matters.",
         ],
       },
       {
@@ -179,9 +158,10 @@ export const GUIDES = [
         ],
       },
       {
-        h: "How NexGen Pharma Solutions helps",
+        h: "Why manufacturers choose NexGen Pharma Solutions",
         p: [
-          "NexGen Pharma Solutions runs Revised Schedule M gap assessments and readiness programmes for Indian manufacturers, covering quality systems, documentation, premises, validation and data integrity, alongside preparation for international regulators.",
+          "NexGen Pharma Solutions runs Revised Schedule M gap assessments and readiness programmes for Indian manufacturers, covering quality systems, documentation, premises, validation and data integrity, and plans the upgrade against the export markets each site serves, so the work is done once.",
+          "NexGen Pharma Solutions has delivered 200+ projects for 50+ clients in 15+ countries, with a 100% success record across the USFDA, EDQM, KFDA (MFDS), MHRA, WHO-GMP, EU GMP, PMDA and ANVISA inspections it has prepared clients for, including USFDA inspections with zero Form 483 observations. Its work is led by Managing Director Ashwani Shrivastav, who has 25+ years in pharmaceutical quality and has led five plants as Head of Quality.",
         ],
       },
     ],

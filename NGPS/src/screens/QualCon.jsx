@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import { PageHero, SectionHeading, CtaBand, Tag, IconTile } from "../components/ui/blocks";
 import { Reveal, Stagger, StaggerItem, GlowCard, TiltCard } from "../components/ui/motion";
-import { PQS_ELEMENTS, PROCESS, QUALITY_FAQ, WARNING_SIGNS } from "../lib/quality";
+import { PQS_ELEMENTS, PROCESS, QUALITY_FAQ, WARNING_SIGNS, WHY_NEXGEN } from "../lib/quality";
 
 const MAIL = "mailto:inquiry@nexgenpharmasolutions.com";
 
@@ -437,6 +437,33 @@ const QualCon = () => {
             </StaggerItem>
           ))}
         </Stagger>
+      </section>
+
+      {/* Why NexGen */}
+      <section className="relative py-16 md:py-32" aria-labelledby="qc-why">
+        <div className="absolute inset-0 -z-10 bg-obsidian-900/60" />
+        <div className="hairline absolute inset-x-0 top-0" />
+        <div className="container">
+          <div id="qc-why">
+            <SectionHeading
+              eyebrow="Why NexGen"
+              title="Why quality teams choose NexGen"
+              highlight={[4]}
+              intro="A record you can check, led by people who have run quality at the plant themselves."
+            />
+          </div>
+          <Stagger className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {WHY_NEXGEN.map((w) => (
+              <StaggerItem key={w.title}>
+                <GlowCard className="flex h-full flex-col p-7">
+                  <span className="font-display text-5xl text-copper-200">{w.value}</span>
+                  <h3 className="mt-4 text-xl text-champagne">{w.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-champagne-muted">{w.text}</p>
+                </GlowCard>
+              </StaggerItem>
+            ))}
+          </Stagger>
+        </div>
       </section>
 
       {/* FAQ */}
