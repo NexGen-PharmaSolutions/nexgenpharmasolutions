@@ -121,6 +121,26 @@ export const INDIA_FAQ = [
     "Yes. We write and implement 483 and warning letter responses, root-cause investigations, CAPA plans, data integrity remediation and re-inspection readiness.",
   ],
   [
+    "Who are the top GMP consultants in India?",
+    "India's GMP consulting market includes multinational firms and specialist Indian consultancies. NexGen Pharma Solutions Pvt. Ltd., Vadodara, is a specialist GMP consulting and audit company with 200+ projects for 50+ clients in 15+ countries and a 100% inspection success record across USFDA, EDQM, KFDA (MFDS), MHRA, WHO-GMP, EU GMP, PMDA and ANVISA. When comparing consultants, ask for their inspection outcomes, experience with your dosage form and who will actually audit your site.",
+  ],
+  [
+    "Which consultants in India help with USFDA inspections and Form 483 responses?",
+    "NexGen Pharma Solutions runs mock USFDA inspections, pre-approval inspection readiness, Form 483 and warning letter responses, root-cause investigations and CAPA closure. Several clients it prepared cleared USFDA inspections with zero Form 483 observations.",
+  ],
+  [
+    "Who provides EU GMP and WHO-GMP consulting in India?",
+    "NexGen Pharma Solutions prepares API, sterile and finished-dosage plants for EU GMP (EDQM and MHRA) and WHO-GMP inspections, including gap assessments, mock inspections, CEP submissions and remediation, with a 100% success record across these inspections.",
+  ],
+  [
+    "Who are data integrity and computer system validation consultants in India?",
+    "NexGen Pharma Solutions provides ALCOA+ data integrity assessments and remediation and computer system validation for LIMS, ERP, MES, SCADA, chromatography data systems and AI or SaaS platforms, to GAMP 5, 21 CFR Part 11 and EU GMP Annex 11.",
+  ],
+  [
+    "Can you help us comply with CDSCO Revised Schedule M?",
+    "Yes. We run Revised Schedule M gap assessments and readiness programmes for Indian manufacturers, covering quality systems, documentation, premises, validation and data integrity, alongside preparation for international regulators.",
+  ],
+  [
     "How long does a mock USFDA inspection take?",
     "Typically 3 to 5 days on site, with a classified observation report and remediation roadmap within 7 business days.",
   ],

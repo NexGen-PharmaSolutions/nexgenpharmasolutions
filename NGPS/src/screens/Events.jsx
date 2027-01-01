@@ -13,14 +13,13 @@ import {
   Zap,
 } from "lucide-react";
 import { PageHero, SectionHeading, CtaBand, CtaLink, Tag, IconTile } from "../components/ui/blocks";
-import { Reveal, Stagger, StaggerItem, TiltCard, GlowCard, Magnetic } from "../components/ui/motion";
-import { EVENTS, eventStatus, getEvent, boothLabel } from "../lib/events";
+import { Reveal, Stagger, StaggerItem, TiltCard, GlowCard } from "../components/ui/motion";
+import { EVENTS, eventStatus, getEvent } from "../lib/events";
 import { CONTACT_EMAIL } from "../lib/seo";
 
 const INDIA_ID = "cphi-india-2026";
 const MILAN_ID = "cphi-milan-2026";
 const BOOK_URL = `/contactus?event=${INDIA_ID}`;
-const DIRECTIONS_URL = "https://www.google.com/maps/search/?api=1&query=Yashobhoomi+IICC+Dwarka+New+Delhi";
 
 // Photos taken at these specific shows. Other shows have no photo yet, so we
 // don't reuse one show's picture to illustrate another.
@@ -125,8 +124,7 @@ function IndiaFeature() {
     [CalendarDays, "Dates", ev.dates],
     [MapPin, "Venue", ev.venue],
     [Navigation, "City", ev.city],
-    [MapPin, "Our stand", boothLabel(ev) ?? "Shared with every booked meeting"],
-    [Briefcase, "Talk to us about", "GMP audits, CSV, data integrity, DMF/CEP strategy"],
+    [Briefcase, "What we discussed", "GMP audits, CSV, data integrity, DMF/CEP strategy"],
   ];
 
   return (
@@ -140,7 +138,7 @@ function IndiaFeature() {
             <div className="grid lg:grid-cols-[1.15fr_0.85fr]">
               <div className="p-7 sm:p-10 md:p-14">
                 <div className="flex flex-wrap items-center gap-3">
-                  <span className="eyebrow">Now heading to</span>
+                  <span className="eyebrow">We exhibited</span>
                   <Tag>{ev.dates}</Tag>
                 </div>
                 <h2 className="mt-6 text-display-lg text-champagne">
@@ -153,14 +151,7 @@ function IndiaFeature() {
                 </div>
 
                 <div className="mt-10 flex flex-wrap gap-4">
-                  <CtaLink to={BOOK_URL}>Book a meeting at CPHI India</CtaLink>
-                  <Magnetic strength={0.2}>
-                    <a href={DIRECTIONS_URL} target="_blank" rel="noopener noreferrer" className="btn-ghost group">
-                      <MapPin className="h-4 w-4" />
-                      Get directions
-                      <span className="sr-only">(opens Google Maps in a new tab)</span>
-                    </a>
-                  </Magnetic>
+                  <CtaLink to={BOOK_URL}>Met us at CPHI India? Follow up</CtaLink>
                 </div>
               </div>
 
@@ -430,10 +421,10 @@ const Events = () => {
         eyebrow={indiaStatus === "past" ? "Events & industry engagement" : `Next: CPHI India 2026 · ${india.dates}`}
         title="Events & Industry Engagement"
         highlight={[2, 3]}
-        intro="We exhibit where pharmaceutical manufacturing is actually bought, sold and regulated. Frankfurt, Delhi, the Pharma & Tech zone at CPHI Milan, and next, CPHI India 2026 at Yashobhoomi, New Delhi."
+        intro="We exhibit where pharmaceutical manufacturing is actually bought, sold and regulated: Frankfurt, Delhi, the Pharma & Tech zone at CPHI Milan, and CPHI India 2026 at Yashobhoomi, New Delhi."
         scene="gyro"
-        primary={{ to: BOOK_URL, label: "Book a meeting at CPHI India" }}
-        secondary={{ href: `#${MILAN_ID}`, label: "CPHI Milan recap" }}
+        primary={indiaStatus === "past" ? { to: "/contactus", label: "Get in touch" } : { to: BOOK_URL, label: "Book a meeting at CPHI India" }}
+        secondary={{ href: `#${INDIA_ID}`, label: "CPHI India recap" }}
       >
         {indiaStatus !== "past" && (
           <Reveal delay={0.6} className="mt-10">
@@ -455,7 +446,7 @@ const Events = () => {
 
       <IndiaFeature />
       <MilanRecap />
-      <MeetingFormats />
+      {indiaStatus !== "past" && <MeetingFormats />}
       <Timeline />
       <WhyEngagement />
 
