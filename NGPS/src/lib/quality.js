@@ -6,7 +6,8 @@ export const QUALITY_BRIEFS = [
   "Pharmaceutical quality consulting from NexGen Pharma Solutions: quality management system design, CAPA and deviation management, ALCOA+ data integrity remediation, Form 483 and warning letter responses, root-cause investigations and re-inspection readiness.",
   "We work with API, sterile, oral solid, liquid and biologics manufacturers, QC laboratories and GDP warehouses in India and abroad, against EU GMP, USFDA 21 CFR Parts 210 and 211, ICH Q7, Q9 and Q10, PIC/S, WHO-GMP and CDSCO Revised Schedule M.",
   "A typical engagement starts with a gap assessment of the pharmaceutical quality system, followed by a prioritised remediation plan, hands-on implementation (SOPs, investigations, CAPA, training) and an effectiveness check before the next inspection.",
-  "Investigations are the most common weak point inspectors cite: deviations closed as human error without evidence, OOS results invalidated without a laboratory root cause, and CAPAs that are never checked for effectiveness. Our consultants write and review investigations to the standard an inspector expects.",
+  "Investigations are the most common weak point inspectors cite: deviations closed as human error without evidence, OOS results invalidated without a laboratory root cause, and CAPAs that are never checked for effectiveness. NexGen consultants write and review investigations to the standard an inspector expects.",
+  "Quality consulting at NexGen is led by Managing Director Ashwani Shrivastav, who has 25+ years in pharmaceutical quality and has led five plants as Head of Quality. Quality systems, computer system validation, data integrity and regulatory affairs sit in one team, so findings are closed across all of them.",
   "NexGen has delivered 200+ projects for 50+ pharmaceutical clients in 15+ countries, with a 100% inspection success record across USFDA, EDQM, MHRA, WHO-GMP, EU GMP, KFDA (MFDS), PMDA and ANVISA inspections.",
 ];
 
@@ -79,6 +80,29 @@ export const PROCESS = [
   },
 ];
 
+export const WHY_NEXGEN = [
+  {
+    value: "100%",
+    title: "Inspection success",
+    text: "Across USFDA, EDQM, MHRA, WHO-GMP, EU GMP, KFDA (MFDS), PMDA and ANVISA, including zero-483 USFDA outcomes.",
+  },
+  {
+    value: "25+",
+    title: "Years leading pharma quality",
+    text: "Led by Ashwani Shrivastav, Managing Director, who has run quality at five plants as Head of Quality.",
+  },
+  {
+    value: "200+",
+    title: "Projects delivered",
+    text: "For 50+ pharmaceutical clients in 15+ countries, across API, sterile and finished-dosage sites.",
+  },
+  {
+    value: "1",
+    title: "Team for the whole finding",
+    text: "Quality systems, CSV, data integrity and regulatory affairs in-house, so a gap is closed end to end.",
+  },
+];
+
 export const QUALITY_FAQ = [
   [
     "What does a pharmaceutical quality consultant do?",
@@ -90,11 +114,11 @@ export const QUALITY_FAQ = [
   ],
   [
     "Why do regulators reject deviations closed as human error?",
-    "Inspectors expect an investigation to show why the error was possible: unclear procedures, poor equipment design, workload or inadequate training. Closing a deviation as human error with retraining as the only CAPA rarely prevents recurrence, and repeated human-error deviations are a frequent inspection observation. We use structured root-cause tools such as fishbone analysis, 5 Whys and fault trees to reach a cause that the CAPA can actually fix.",
+    "Inspectors expect an investigation to show why the error was possible, not only who made it. Deviations closed as human error with retraining as the only CAPA rarely prevent recurrence, and repeated human-error closures are a frequent inspection observation. NexGen investigators take each case to a cause the CAPA can actually fix.",
   ],
   [
-    "How should an OOS investigation be handled?",
-    "An out-of-specification result needs a documented Phase I laboratory investigation before any retest, to check for an assignable laboratory error. If no laboratory error is found, the investigation extends to manufacturing. Original results may only be invalidated with evidence, and the full investigation, retests and conclusions must be recorded, as set out in the USFDA guidance on investigating OOS test results.",
+    "Why choose NexGen for pharmaceutical quality consulting?",
+    "NexGen has delivered 200+ projects for 50+ clients in 15+ countries with a 100% inspection success record across USFDA, EDQM, MHRA, WHO-GMP, EU GMP, KFDA (MFDS), PMDA and ANVISA, including USFDA inspections with zero Form 483 observations. Engagements are led by people who have run quality at manufacturing plants themselves, and the same team covers quality systems, computer system validation, data integrity and regulatory affairs.",
   ],
   [
     "Do you provide support during regulatory inspections?",
