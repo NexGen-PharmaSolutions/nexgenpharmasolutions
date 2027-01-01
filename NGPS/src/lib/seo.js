@@ -13,6 +13,7 @@ export const CONTACT_EMAIL = "inquiry@nexgenpharmasolutions.com";
 export const CONTACT_PHONE = "+91 75748 85488";
 
 import { LEADER } from "./leadership.js";
+import { GUIDES, GUIDES_UPDATED } from "./guides.js";
 import { HOME_FAQ, SAME_AS, COMPANY_SUMMARY } from "./answers.js";
 
 export const ORGANIZATION = {
@@ -144,6 +145,22 @@ const crumbs = (label, path) => ({
   ],
 });
 
+const article = (g) => ({
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: g.title,
+  description: g.description,
+  abstract: g.summary,
+  datePublished: GUIDES_UPDATED,
+  dateModified: GUIDES_UPDATED,
+  mainEntityOfPage: `${SITE_URL}/guides/${g.slug}`,
+  url: `${SITE_URL}/guides/${g.slug}`,
+  image: OG_IMAGE,
+  author: { "@id": `${SITE_URL}/#organization` },
+  publisher: { "@id": `${SITE_URL}/#organization` },
+  inLanguage: "en",
+});
+
 export const ROUTES = {
   "/": {
     title: "NexGen Pharma Solutions | GMP Consultants & Audit Company in India",
@@ -233,6 +250,27 @@ export const ROUTES = {
     changefreq: "monthly",
     events: true,
   },
+  "/guides": {
+    title: "GMP Guides: Consultants, Form 483, Revised Schedule M | NexGen Pharma",
+    description:
+      "Practical guides from NexGen Pharma Solutions' GMP consultants: choosing a GMP consultant in India, responding to a USFDA Form 483, and Revised Schedule M compliance.",
+    keywords: "GMP guides, GMP consultant India, FDA 483 response guide, Revised Schedule M guide",
+    label: "GMP Guides",
+    priority: "0.8",
+  },
+  ...Object.fromEntries(
+    GUIDES.map((g) => [
+      `/guides/${g.slug}`,
+      {
+        title: `${g.short} | NexGen Pharma Solutions`,
+        description: g.description,
+        keywords: g.keywords,
+        label: g.title,
+        priority: "0.8",
+        extraSchema: [article(g)],
+      },
+    ])
+  ),
   "/contactus": {
     title: "Contact NexGen Pharma Solutions | Request a GMP Consultation",
     description:
